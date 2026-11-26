@@ -52,7 +52,7 @@ X_entrenamiento , X_prueba, y_entrenamiento, y_prueba = train_test_split( #80% d
     X, 
     y,
     test_size=0.2, # se selecciona el 20% de los datos para prueba
-    random_state=42 # se selecciona el numero 42 para que los resultados sean reproducibles, es decir, que siempre se obtenga la misma división de datos al ejecutar el código varias veces
+    random_state=42, # se selecciona el numero 42 para que los resultados sean reproducibles, es decir, que siempre se obtenga la misma división de datos al ejecutar el código varias veces
     stratify=datos["ciudad"] #intenta repoartir por igual las ciudades de los pisos en los conjuntos de entrenamiento y prueba
 )
 
